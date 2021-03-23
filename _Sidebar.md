@@ -12,3 +12,4 @@
 * [**Frequency Sensor**](https://github.com/Heliflight3D/HeliFlight/wiki/Frequency-Sensor)
 
 # Motors and ESC
+* [**Bidirectional DSHOT and RPM Filter**](https://github.com/ludwigpetrosyan/heliflight/wiki/Bidirectional-DSHOT-and-RPM-Filter)
