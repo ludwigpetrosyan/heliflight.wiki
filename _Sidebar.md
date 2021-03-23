@@ -1,4 +1,4 @@
-### Sidebar:
+### GENERAL:
 
 * [**Home**](https://github.com/Heliflight3D/HeliFlight/wiki)
 * [**How to Build/Compile Heliflight**](https://github.com/Heliflight3D/HeliFlight/wiki/How-to-Build-Heliflight-3D)
