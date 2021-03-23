@@ -13,3 +13,5 @@
 
 # Motors and ESC
 * [**Bidirectional DSHOT and RPM Filter**](https://github.com/ludwigpetrosyan/heliflight/wiki/Bidirectional-DSHOT-and-RPM-Filter)
+* [**DSHOT ESC Protocol**](https://github.com/ludwigpetrosyan/heliflight/wiki/DSHOT-ESC-Protocol)
+
